@@ -4,6 +4,9 @@ An unofficial English patch for **G-MODE Archives+ Xenosaga Pied Piper** (Steam)
 
 Fan translation by **Meseta**.
 
+<img width="2573" height="1397" alt="image" src="https://github.com/user-attachments/assets/105a9215-7ad1-47fa-a743-f9093aa3cb8a" />
+
+
 ## What's translated
 
 - All six episodes: Chapters 1–3, Sequence 1 and 2 of each
