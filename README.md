@@ -68,7 +68,7 @@ so no original game text is distributed.
 
 ## Credits
 
-- Translation: **Meseta**
+- Translation: **Meseta** / Contextual MTL
 - *Xenosaga Pied Piper* © Bandai Namco Entertainment / MONOLITH SOFT. G-MODE Archives+ © G-MODE.
   This is a non-commercial fan project with no affiliation with the rights holders.
 
