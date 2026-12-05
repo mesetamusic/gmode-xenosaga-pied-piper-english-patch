@@ -22,6 +22,8 @@ Fan translation by **Meseta**.
 
 **No game files are included in this patch.** The patcher modifies your own copy of the game.
 
+<img width="2542" height="1416" alt="image" src="https://github.com/user-attachments/assets/cd117e6e-71f3-40e0-9317-2fab8b6d3a4b" />
+
 ## Install
 
 1. Download the latest `XenosagaPP-EnglishPatch.zip` from [Releases](../../releases).
