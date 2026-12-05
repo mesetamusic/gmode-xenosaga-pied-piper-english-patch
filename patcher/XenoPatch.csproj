@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>XenosagaPP-EnglishPatcher</AssemblyName>
+    <RootNamespace>XenoPatch</RootNamespace>
+    <Nullable>disable</Nullable>
+    <Version>1.0.0</Version>
+    <Product>Xenosaga Pied Piper English Patch</Product>
+    <Company>Meseta</Company>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <GenerateBindingRedirectsOutputType>false</GenerateBindingRedirectsOutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Web.Extensions" />
+    <PackageReference Include="Mono.Cecil" Version="0.11.6" />
+  </ItemGroup>
+  <!-- Ship a single exe: Mono.Cecil.dll is embedded and loaded on demand. -->
+  <Target Name="EmbedCecil" AfterTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <EmbeddedResource Include="@(ReferenceCopyLocalPaths)" Condition="'%(Filename)%(Extension)' == 'Mono.Cecil.dll'" LogicalName="Mono.Cecil.dll" />
+    </ItemGroup>
+  </Target>
+</Project>
